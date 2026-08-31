@@ -1,7 +1,7 @@
 # Window manager — behaviour specification
 
 This document records design behaviour, including planned work. It is not a
-compatibility or feature acceptance report; see [compatibility](Compatibility).
+compatibility or feature acceptance report; see [compatibility](https://github.com/gysosin/droidpier/wiki/Compatibility).
 
 M8 replaces external scrcpy windows with app windows composited **inside** the
 DroidPier workspace. This is the behaviour the UI implements. Written

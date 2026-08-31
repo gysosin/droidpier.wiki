@@ -26,7 +26,7 @@ part of the source repository. Run only one Flutter command at a time per SDK.
 `cd apps/desktop && flutter run -d linux` starts the application. For a safe
 UI preview without a phone, use `flutter run -d linux -t lib/ui/preview/preview_app.dart`.
 Development deployments use the debug companion; do not overwrite a release
-installation without reviewing the [signature migration warning](Getting-started).
+installation without reviewing the [signature migration warning](https://github.com/gysosin/droidpier/wiki/Getting-started).
 
 For each package under `packages/` and `plugins/open_dex_platform`, run
 `dart pub get`, `dart analyze` and `dart test`. For desktop changes, run the
@@ -38,7 +38,7 @@ Use synthetic data for notification, clipboard, stream and screenshot checks.
 
 ## Layout and contracts
 
-See [architecture](Architecture). Keep backend integration out of UI code.
+See [architecture](https://github.com/gysosin/droidpier/wiki/Architecture). Keep backend integration out of UI code.
 The public product is DroidPier; stable package names, environment variables,
 application IDs and protocol version 1 retain their existing identifiers to
 avoid breaking installations and clients. Do not rename these as cosmetic edits.
@@ -49,7 +49,7 @@ Flutter; the pubspec version must remain consistent and is checked in CI.
 
 ## Release builds
 
-See [releasing](Releasing). Release APKs require your own signing key when
+See [releasing](https://github.com/gysosin/droidpier/wiki/Releasing). Release APKs require your own signing key when
 building a fork. Never commit a key or password. Official updates must use the
 maintainer's permanent key. Build the Android payload once, then use the same APK
 and shell-agent JAR across every desktop package.

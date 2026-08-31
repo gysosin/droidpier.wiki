@@ -1,7 +1,7 @@
 # Contributing to DroidPier
 
 Issues, documentation fixes, compatibility reports, and pull requests are welcome.
-Read the [development guide](Development) before changing code.
+Read the [development guide](https://github.com/gysosin/droidpier/wiki/Development) before changing code.
 
 For bugs, include the release version, desktop OS/architecture, Android version,
 steps to reproduce, and expected versus actual behavior. Never upload pairing

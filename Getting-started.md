@@ -10,7 +10,7 @@ Linux builds target x86-64, glibc 2.35 or newer, GTK 3, and a working OpenGL dri
 Musl-based distributions such as Alpine are not supported by these binaries.
 
 DroidPier uses FFmpeg under LGPL-2.1-or-later. The matching source and build
-instructions must accompany each binary release; see [third-party software](Third-party-software).
+instructions must accompany each binary release; see [third-party software](https://github.com/gysosin/droidpier/wiki/Third-party-software).
 
 ## Verify a download
 
@@ -67,8 +67,14 @@ and are not advertised as validated wireless configurations.
 
 ## Companion status and permissions
 
+<img src="https://raw.githubusercontent.com/gysosin/droidpier/main/docs/images/companion-setup.png" width="320" alt="DroidPier Companion setup on a clean Android emulator" />
+
+*Actual Android setup screen on a clean emulator; full device compatibility is
+tracked separately.*
+
+
 The companion installs on Android 8 or later, but installation alone does not
-establish full desktop compatibility. See [compatibility](Compatibility).
+establish full desktop compatibility. See [compatibility](https://github.com/gysosin/droidpier/wiki/Compatibility).
 The setup screen reports a desktop connection only after the authenticated
 connection opens. Its Disconnect button is enabled only when both applications
 support the negotiated disconnect command. Disconnect ends the session; use the
