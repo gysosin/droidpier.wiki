@@ -7,6 +7,7 @@
 * [[Window manager|Window-manager]]
 * [[Releasing|Releasing]]
 * [[Third party software|Third-party-software]]
+* [[Runtime provenance|Runtime-provenance]]
 * [[Roadmap|Roadmap]]
 * [[Maintainers|Maintainers]]
 * [[Contributing|Contributing]]

@@ -3,7 +3,8 @@
 Your Android. A bigger workspace.
 
 Start with the [user guide](https://github.com/gysosin/droidpier/wiki/Getting-started), then check [compatibility](https://github.com/gysosin/droidpier/wiki/Compatibility).
-The first Linux/Android beta is being prepared. A build is not a tested release.
+The first Linux/Android download is an experimental preview. Physical-phone and
+complete distribution validation remain pending; see the release notes.
 
 | Topic | Guide |
 | --- | --- |
