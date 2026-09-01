@@ -17,6 +17,7 @@ complete distribution validation remain pending; see the release notes.
 | Signing, packaging and publication checklist | [Releasing](https://github.com/gysosin/droidpier/wiki/Releasing) |
 | Dependency licenses and corresponding source | [Third-party software](https://github.com/gysosin/droidpier/wiki/Third-party-software) |
 | Planned support | [Roadmap](https://github.com/gysosin/droidpier/wiki/Roadmap) |
+| Proposed UI, companion and test work | [UI roadmap](https://github.com/gysosin/droidpier/blob/main/docs/UI_ROADMAP.md) |
 | Changes and upgrade notes | [Changelog](https://github.com/gysosin/droidpier/wiki/Changelog) · [Beta notes](https://github.com/gysosin/droidpier/blob/main/docs/releases/0.1.0-beta.1.md) |
 | Contributing and maintainer contact | [Contributing](https://github.com/gysosin/droidpier/wiki/Contributing) · [Maintainers](https://github.com/gysosin/droidpier/wiki/Maintainers) |
 | Reporting vulnerabilities and conduct concerns | [Security](https://github.com/gysosin/droidpier/wiki/Security) · [Code of conduct](https://github.com/gysosin/droidpier/wiki/Code-of-conduct) |
