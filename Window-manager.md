@@ -65,14 +65,17 @@ dimmed running-dot. Restoring returns it to its previous geometry, which the
 backend must remember — the UI deliberately does not.
 
 **Title-bar menu.** Right-click the title bar for snapping to either half or
-any quarter, Maximise or Restore, Minimise, Fullscreen, Close, Close others,
-and turning the window Portrait or Landscape. The orientation entry names where
+any quarter, *Move to desk n* for each desk the window is not already on,
+Maximise or Restore, Minimise, Fullscreen, Close, Close others, and turning
+the window Portrait or Landscape. The orientation entry names where
 it will go rather than where it is, and it inverts the *content* aspect rather
 than the frame's — swapping the frame's own width and height would leave the
 video letterboxed by exactly the title bar's height.
-Entries appear only where the window API can perform them: there is no
-always-on-top, and no move-to-workspace until workspaces exist, so neither is
-offered even in a disabled form.
+Entries appear only where the window API can perform them. There is no
+always-on-top anywhere in that API, so it is not offered even in a disabled
+form. Move-to-desk is offered because the API moves windows between desks; it
+disappears where the host has no desks, such as a test harness, rather than
+appearing and doing nothing.
 
 **When no video arrives.** A window can be streaming, hold a texture, and never
 have a frame painted into it. That renders as a black rectangle with a lit Live

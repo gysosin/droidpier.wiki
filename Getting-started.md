@@ -69,6 +69,8 @@ the shortcuts themselves, so it cannot fall out of date.
 | `Ctrl + /`, `F1`, `?` | Show every keyboard shortcut |
 | `Alt + Tab` | Switch window |
 | `Alt + Shift + Tab` | Switch window, backwards |
+| `Ctrl + Alt + →` | Next desk |
+| `Ctrl + Alt + ←` | Previous desk |
 | `F11` | Fullscreen the focused window |
 | `Ctrl + Shift + D` | Stream diagnostics |
 | `Esc` | Close whatever is open, one layer at a time |
@@ -80,6 +82,34 @@ Arrow **Up** and **Down** move the selection, **Enter** opens it.
 
 **Pinning.** Right-click any app and choose *Pin to top* to give it a row of its
 own above the rest.
+
+## Searching from the desk
+
+The Google bar on the desk searches on the phone: the phone's own browser
+opens as a desk window on the results page, and you carry on using it there.
+It needs a browser on the phone that appears in the app list. If there is
+none, the desk says so rather than quietly opening something on the computer.
+
+## Desks
+
+The four keys in the taskbar are four desks, and every window lives on one of
+them. Right-click a window's title bar and choose *Move to desk 2* to send it
+there, or press **Ctrl + Alt + →** and **Ctrl + Alt + ←** to step between
+desks from the keyboard. The desk names the one you land on for a moment. An
+app you open lands on the desk you are looking at.
+
+## Phone mirror
+
+*Phone Mirror* in the desk header opens a phone-shaped frame at the bottom
+right showing the phone's own screen, live. It is view only: what the phone
+displays appears here and rotates with it, but taps and keys go to the app
+windows, not to the mirror. Close the frame with its dot or the header pill to
+stop the stream; disconnecting the phone stops it too.
+
+The frame says what it is doing when it has no picture to show. *Connecting*
+means the stream is starting; if it stops, the frame gives the reason and a
+*Retry*. A phone with its screen off mirrors as black, because that is what
+the phone is showing.
 
 ## Wireless pairing
 

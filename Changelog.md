@@ -2,6 +2,34 @@
 
 ## Unreleased
 
+Phone-facing behaviour: desks that do something, the phone's own screen on
+the desk, search that opens on the phone, and a pass over how surfaces open.
+
+- The desk search opens in the phone's browser, as a desk window on the
+  results page, rather than in the browser on the computer. It needs a
+  browser the app list carries; with none, the desk says so.
+- *Phone Mirror* streams the phone's own screen into the phone-shaped frame,
+  view only. It follows the phone when it rotates, and states plainly what it
+  is doing when it has no picture: connecting, or the reason it stopped with
+  a retry.
+- Windows move between desks. *Move to desk n* in the title-bar menu for each
+  desk a window is not on, Ctrl+Alt+Left and Ctrl+Alt+Right to step between
+  desks, and the desk names the one you land on for a moment.
+- App icons arrive as the app's own artwork. They are read from each app's
+  resources before the launcher's themed drawable, so phones that hand out
+  pre-cut circles no longer flatten every icon into a white disc.
+- Everything that opens now opens: the launcher, the modals, the control
+  centre, the notification centre, the mirror and the companion view fade and
+  rise into place. Closing stays instant, so a dismiss never lags the key.
+- The launcher lists app names, not package names; system apps keep a small
+  *System* tag.
+- The tray clock is a readout again. The status cluster is the one door to
+  the control centre, and it and the bell ring while their panel is open.
+- Settings fill their card, and the companion view is its own phone frame
+  naming the computer the phone is linked to and how long it has been.
+- One icon scale across every surface, replacing the nine sizes that had
+  accumulated.
+
 Desktop shell improvements. Keyboard, launcher and window management.
 
 - Keyboard shortcuts are defined once and documented by construction. Ctrl+/,
